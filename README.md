@@ -1,5 +1,3 @@
-# Create README.md documentation
-
 readme = """# Text File Reading and Writing Using Python
 
 ## Project Description
