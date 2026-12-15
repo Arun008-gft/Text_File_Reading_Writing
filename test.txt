@@ -1,0 +1,3 @@
+Apple is good.
+Apple is tasty.
+Python is easy.
